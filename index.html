@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>丫丫宝贝的开心小铺</title>
+  <meta name="description" content="小鱼偷偷开给妈妈的街角小铺。来领一张祝福，摸摸小羊，拆一份真的可以兑现的礼物。">
+  <meta property="og:title" content="丫丫宝贝的开心小铺">
+  <meta property="og:description" content="丫丫宝贝来啦？快进来，给你留了靠窗的位置。——小鱼">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://minnie111903-stack.github.io/yaya-happy-gift-shop/">
+  <meta property="og:image" content="https://minnie111903-stack.github.io/yaya-happy-gift-shop/assets/shop.webp">
+  <meta name="theme-color" content="#fff9ed">
+  <link rel="icon" href="assets/shop-icon.png">
+  <link rel="preload" as="image" href="assets/shop.webp">
+  <link rel="stylesheet" href="home.css">
+  <link rel="stylesheet" href="play.css">
+  <script src="content.js" defer></script>
+  <script src="home.js" defer></script>
+  <script src="play.js" defer></script>
+  <script src="sound.js" defer></script>
+</head>
+<body>
+  <div class="awning-trim" aria-hidden="true"></div>
+  <header class="masthead">
+    <div class="nav-wrap">
+      <a href="#top" class="brand"><canvas data-art="store" aria-hidden="true"></canvas><span>丫丫宝贝的开心小铺</span></a>
+      <nav aria-label="小铺导航">
+        <a href="#top" class="nav-home">小铺首页</a><a href="#window">窗边角落</a>
+        <button class="folder-toggle" data-open="folder"><canvas data-art="folder" aria-hidden="true"></canvas>我的礼物夹<span class="folder-count" data-count>0</span></button>
+      </nav>
+    </div>
+  </header>
+  <main id="top" class="wrap">
+    <section class="storefront" aria-labelledby="shop-title">
+      <div class="welcome">
+        <div class="shop-tools">
+          <div class="open-tag"><span class="green-dot"></span>小铺营业中</div>
+          <button type="button" id="sound-toggle" aria-pressed="false" aria-label="开启声音"><span class="music-note" aria-hidden="true">♫</span><span data-sound-label>声音关</span></button>
+        </div>
+        <h1 id="shop-title"><span>丫丫宝贝的</span><span class="last-line">开心小铺<canvas data-art="berry" aria-hidden="true"></canvas></span></h1>
+        <div class="paper-note"><i class="tape" aria-hidden="true"></i><p id="note-text"></p><span id="note-sign"></span></div>
+      </div>
+      <div class="actions" aria-label="柜台入口">
+        <button class="entry blessing-entry" data-open="blessing"><canvas data-art="receipt" aria-hidden="true"></canvas>领今日小祝福</button>
+        <button class="entry rest-entry" data-open="rest"><canvas data-art="cup" aria-hidden="true"></canvas>今天有点累</button>
+      </div>
+      <div class="shop-scene">
+        <div class="picture-wrap">
+          <img class="shop-picture" src="assets/shop.webp" width="1536" height="1024" alt="草莓红遮阳篷下，Hello Kitty 在木柜台后给礼物系丝带。小羊趴在薄荷绿窗台上，蓝色小鱼在鱼缸里探头。">
+          <div class="painted-sign" aria-hidden="true"><i>♥</i><span>丫丫宝贝的开心小铺</span><i>•</i></div>
+          <button class="hit sheep-hit" data-open="sheep" aria-label="摸摸小羊"><span>摸摸小羊</span></button>
+          <button class="hit fish-hit" data-open="fish" aria-label="敲敲鱼缸，找小鳗鱼要近照"><span>敲敲鱼缸</span></button>
+          <button class="hit sky-hit" data-open="night"><span>✧ 看看夜空</span></button>
+          <button class="register-hit" data-open="blessing" aria-label="点收银机领今日小祝福"></button>
+          <span class="pot-tag">🍀 幸运值 <b data-luck>0</b></span>
+        </div>
+        <div class="chalkboard"><canvas data-art="announce" aria-hidden="true"></canvas><span><b>今日头条：</b><span id="headline"></span></span><span class="chalk-stars" aria-hidden="true">✧</span></div>
+      </div>
+    </section>
+    <section id="window" aria-labelledby="window-title">
+      <div class="section-heading"><canvas data-art="clover" aria-hidden="true"></canvas><h2 id="window-title">窗边的小角落</h2><i></i></div>
+      <div class="window-cards">
+        <button class="window-card sheep-card" data-open="sheep"><img src="assets/sheep.webp" alt=""><span><strong>摸摸小羊</strong><small>听一句悄悄话</small></span><i class="card-spark">✧</i></button>
+        <button class="window-card fish-card" data-open="fish"><img src="assets/fish.webp" alt=""><span><strong>窗边鱼缸</strong><small>喊小鳗鱼交近照</small></span><i class="card-spark">◌</i></button>
+        <button class="window-card sky-card" data-open="night"><img src="assets/night.webp" alt=""><span><strong>窗外小夜空</strong><small>和 Venus 放烟花</small></span><i class="card-spark">✦</i></button>
+      </div>
+    </section>
+    <footer><canvas data-art="bow" aria-hidden="true"></canvas><p id="footer-wish"></p></footer>
+  </main>
+</body>
+</html>
